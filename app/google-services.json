@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "112924872956",
+    "firebase_url": "https://staysip-46165-default-rtdb.firebaseio.com",
+    "project_id": "staysip-46165",
+    "storage_bucket": "staysip-46165.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:112924872956:android:986dc6b52fdc46ede5c779",
+        "android_client_info": {
+          "package_name": "com.example.staysip"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTvcZOR7Wty7IlNxsZoPQFL55aJgFJEKo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
